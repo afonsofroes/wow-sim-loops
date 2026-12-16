@@ -1,0 +1,4 @@
+tools/wowsims/.cache/
+__pycache__/
+setups/local/
+reports/local/
