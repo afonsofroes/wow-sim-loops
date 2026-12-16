@@ -18,7 +18,7 @@ It's built to be driven by an AI coding agent such as [Claude Code](https://clau
 You need macOS, Linux, or Windows with WSL, plus Python 3, `curl` and `unzip`.
 
 ```sh
-git clone https://github.com/afonsofroes/wow-log-analysis && cd wow-log-analysis
+git clone https://github.com/afonsofroes/wow-sim-loops && cd wow-sim-loops
 sh tools/wowsims/fetch.sh                   # downloads the official wowsimcli and the item database
 python3 -I tools/wowsims/selfcheck.py       # should end with "ok"
 ```
