@@ -44,7 +44,7 @@ Single swaps from BiS: Unstoppable Force −28, Blackhand's Breadth for the Drag
 
 ## Hit
 
-The build has 6.8% hit: 5.8% from gear and 1% from Tidal Focus. The sim caps melee hit at 7.0% against this target. Hit sweeps flatten at 7.0% with and without Tidal Focus, although the code's base miss is 8%; the missing 1% wasn't traced. Going 0.2% short costs 3.9 DPS, and no hit swap the search tried made that back.
+The build has 7.8% hit: 5.8% from gear, 1% from Tidal Focus and 1% from the Dwarf racial (Artisan's Precision). The cap against this target is 8%. (An earlier version of this report said 7.0% because it left out the racial.) Going 0.2% short costs 3.9 DPS, and no hit swap the search tried made that back.
 
 ## Limits
 
